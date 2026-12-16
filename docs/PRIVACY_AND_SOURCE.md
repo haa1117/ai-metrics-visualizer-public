@@ -4,7 +4,7 @@
 
 The source code (`app.py`, configuration files, and styles) is private. This repository contains portfolio documentation, screenshots and design references only. The analysis directory is not included in the public repository.
 
-## Demo data
+## Sample data
 
 All metrics, trends, and comparison data shown in screenshots and dashboards are fictional and generated synthetically:
 - Fidelity and compression metrics are hard-coded constants.
@@ -27,4 +27,4 @@ Logos, branding, and original artwork are owned by their respective creators. No
 
 No credentials, API keys, database connection strings, or sensitive environment variables are stored in this repository. The application has no runtime dependencies on external services.
 
-Screenshots use the built-in demo dashboard interface. No personal data, real user information, or third-party integrations appear in any image.
+Screenshots use the built-in dashboard interface. No personal data, real user information, or third-party integrations appear in any image.

@@ -2,7 +2,7 @@
 
 # AI Metrics Visualizer
 
-**Marketing-ready dashboard for AI model performance metrics: animated counters, dual-axis trends, and model comparison—all hard-coded demo data, no backend.**
+**Marketing-ready dashboard for AI model performance metrics: animated counters, dual-axis trends, and model comparison—all hard-coded sample data, no backend.**
 
 **Python**<br/>Streamlit · Plotly · Pandas · NumPy
 
@@ -16,15 +16,15 @@
     <td><img src="assets/screenshots/ai-metrics-visualizer-full-dashboard.webp" width="300" alt="Full dashboard with animated metric cards, progress bars, and dual-axis trend chart" /></td>
   </tr>
 </table>
-<sub>Screenshots are real captures of a local build running on fictional demo data.</sub>
+<sub>Screenshots are real captures of a local build running on fictional sample data.</sub>
 
 </div>
 
 ---
 
-## Web Demo
+## Live link
 
-[Open the web demo](https://fw-global-orpin.vercel.app/demos/ai-metrics-visualizer/index.html) to try it in the browser.
+[Open AI Metrics Visualizer](https://fw-global-orpin.vercel.app/demos/ai-metrics-visualizer/index.html) to try it in the browser.
 
 ## Product at a Glance
 
@@ -81,7 +81,7 @@ More: [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md).
 
 ## Scope
 
-**Demo mode.** This is a portfolio showcase dashboard with no real AI backend, database, or persistent state. All metrics are hard-coded; the trend chart draws synthetic data (random normal distribution) on each session. The value is in the UI/UX design and visualization patterns—how to present static data as animated, engaging, "live" dashboards.
+**Sample-data mode.** This is a portfolio showcase dashboard with no real AI backend, database, or persistent state. All metrics are hard-coded; the trend chart draws synthetic data (random normal distribution) on each session. The value is in the UI/UX design and visualization patterns—how to present static data as animated, engaging, "live" dashboards.
 
 **Python version:** Runs on Python 3.12+ with current Streamlit, Plotly, Pandas, and NumPy. Original pinned versions (Streamlit 1.32, Pandas<2, NumPy<1.25) do not install on Python 3.13+; update or remove version pins for modern setups.
 
